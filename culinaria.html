@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MUSEU DIGITAL AFRO-BRASILEIRO | Culinária</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="container-fluid">
+      <nav id="menu" class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="index.html">MUSEU AFRO-BRASILEIRO</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#menu-links"
+          aria-controls="menu-links"
+          aria-expanded="false"
+          aria-label="Alterna navegação"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu-links">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="acervo.html">Acervo / Coleções</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="personalidades.html">Personalidades</a>
+            </li>
+
+            <li class="nav-item dropdown active">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="dropCultura"
+                role="button"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Cultura
+              </a>
+              <div class="dropdown-menu" aria-labelledby="dropCultura">
+                <a class="dropdown-item" href="musica.html">Música e Arte</a>
+                <a class="dropdown-item active" href="culinaria.html"
+                  >Culinária <span class="sr-only">(atual)</span></a
+                >
+                <a class="dropdown-item" href="capoeira.html">Capoeira</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="row alinhamento-conteudo mt-4" id="cabecalho-culinaria">
+        <div class="col-12 text-center p-3 rounded shadow-lg">
+          <h2>A Força do Dendê: Culinária Afro-Brasileira</h2>
+          <p>
+            Uma mistura ancestral de sabores e técnicas que fundiu ingredientes
+            africanos, europeus e indígenas, dando origem aos pratos mais
+            emblemáticos do Brasil.
+          </p>
+          <hr />
+        </div>
+      </div>
+
+      <div class="row alinhamento-conteudo mt-4 mb-5">
+        <div class="col-lg-6 mb-4 bg-light p-4 rounded shadow">
+          <h3 class="text-left titulo-secao-culinaria">
+            História, Ingredientes e Influência
+          </h3>
+
+          <p>
+            A cozinha afro-brasileira nasceu nas senzalas e nos quilombos, sendo
+            uma arte de sobrevivência. Os africanos utilizavam ingredientes que
+            conseguiam cultivar ou que eram descartados pelos senhores de
+            engenho, misturando-os com elementos trazidos da África, como o
+            dendê, o quiabo e o feijão fradinho.
+          </p>
+
+          <p>
+            Essa culinária reflete a resistência cultural, onde o ato de
+            cozinhar e comer se tornou um momento de celebração da identidade. O
+            uso do azeite de dendê, do leite de coco e de temperos fortes
+            caracteriza a sua alma, sendo o Bahia o estado onde essa herança é
+            mais evidente.
+          </p>
+
+          <h4 class="mt-4 subtitulo-culinaria">O Sagrado e o Profano à Mesa</h4>
+          <p>
+            Muitos pratos típicos têm raízes nas oferendas religiosas do
+            Candomblé (como o Abará), passando a integrar a alimentação diária,
+            demonstrando a forte ligação entre a fé, a cultura e a comida no
+            Brasil.
+          </p>
+          <a
+            href="https://www.academiaassai.com.br/noticia/culinaria-afro-baiana"
+            target="_blank"
+            class="btn btn-primary mt-3 btn-sm"
+            >Ver Documentário sobre Sabores</a
+          >
+        </div>
+
+        <div class="col-lg-6 mb-4 bg-light p-4 rounded shadow">
+          <h3 class="text-left titulo-secao-culinaria">
+            Pratos Emblemáticos e Onde Encontrá-los
+          </h3>
+
+          <div class="media p-3 border rounded mb-3 shadow-sm card-culinaria">
+            <img
+              src="img/acaraje.jpg"
+              alt="Acarajé"
+              class="mr-3 rounded-circle img-culinaria"
+              style="width: 75px; height: 75px; object-fit: cover"
+            />
+            <div class="media-body">
+              <h4 class="mt-0 subtitulo-culinaria">Acarajé (Comida de Rua)</h4>
+              <p class="mb-0">
+                Bolinho de feijão fradinho frito no azeite de dendê, recheado
+                com vatapá, camarão e salada. É um Patrimônio da Bahia.
+              </p>
+            </div>
+          </div>
+
+          <div class="media p-3 border rounded mb-3 shadow-sm card-culinaria">
+            <img
+              src="img/moqueca.jpg"
+              alt="Moqueca"
+              class="mr-3 rounded-circle img-culinaria"
+              style="width: 75px; height: 75px; object-fit: cover"
+            />
+            <div class="media-body">
+              <h4 class="mt-0 subtitulo-culinaria">
+                Moqueca (Cozido de Peixe)
+              </h4>
+              <p class="mb-0">
+                Guisado de peixe ou camarão cozido lentamente em leite de coco,
+                azeite de dendê, pimentões e coentro.
+              </p>
+            </div>
+          </div>
+
+          <div class="media p-3 border rounded mb-3 shadow-sm card-culinaria">
+            <img
+              src="img/vatapa.jpg"
+              alt="Vatapá"
+              class="mr-3 rounded-circle img-culinaria"
+              style="width: 75px; height: 75px; object-fit: cover"
+            />
+            <div class="media-body">
+              <h4 class="mt-0 subtitulo-culinaria">Vatapá (Creme Denso)</h4>
+              <p class="mb-0">
+                Creme feito com pão, leite de coco, azeite de dendê, amendoim e
+                castanha de caju, usado como acompanhamento ou recheio.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="https://www.youtube.com/results?search_query=receitas+culinaria+afro+brasileira"
+            target="_blank"
+            class="btn btn-primary mt-3 btn-sm"
+            >Ver Vídeos de Receitas</a
+          >
+        </div>
+      </div>
+
+      <div class="row alinhamento-conteudo mt-5">
+        <div class="col-12 bg-dark text-light p-3 text-center">
+          <small
+            >&copy; 2025 Museu Digital Afro-Brasileiro. Projeto Autoral.</small
+          >
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+      integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+      crossorigin="anonymous"
+    ></script>
+    <script src="bootstrap/js/bootstrap.js"></script>
+  </body>
+</html>

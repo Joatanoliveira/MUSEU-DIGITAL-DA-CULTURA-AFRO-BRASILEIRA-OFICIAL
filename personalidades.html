@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MUSEU DIGITAL AFRO-BRASILEIRA | Personalidades</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <style>
+      /* Define que para colunas médias (md) e grandes (lg), cada card ocupa 4/12 do espaço (3 cards por linha) */
+      .card-col {
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+      }
+
+      /* Em telas menores (sm), mantém 2 cards por linha (6/12) */
+      @media (max-width: 767.98px) {
+        .card-col {
+          flex: 0 0 50%;
+          max-width: 50%;
+        }
+      }
+
+      /* NOVO: Ajusta a altura da imagem no card */
+      .card-img-top {
+        height: 200px; /* Altura fixa para as imagens */
+        object-fit: cover; /* Garante que a imagem preencha o espaço mantendo a proporção, cortando o excesso */
+      }
+</style>
+  </head>
+  <body>
+    
+        <div class="container"> 
+      <nav id="menu" class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="index.html">MUSEU AFRO-BRASILEIRO</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#menu-links"
+          aria-controls="menu-links"
+          aria-expanded="false"
+          aria-label="Alterna navegação"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu-links">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="acervo.html">Acervo / Coleções</a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="personalidades.html"
+                >Personalidades <span class="sr-only">(atual)</span></a
+              >
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="dropCultura"
+                role="button"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Cultura
+              </a>
+              <div class="dropdown-menu" aria-labelledby="dropCultura">
+                <a class="dropdown-item" href="musica.html">Música e Arte</a>
+                <a class="dropdown-item" href="culinaria.html">Culinária</a>
+                <a class="dropdown-item" href="capoeira.html">Capoeira</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="row alinhamento-conteudo mt-4">
+        <div class="col-12 text-center">
+          <h2>Galeria de Personalidades Notáveis</h2>
+          
+            <h2>Confira líderes, pensadores e artistas negros do Brasil e do mundo</h2>
+            <h2>que impactaram a história nas áreas de ciência, política e cultura.</h2>
+          
+          <hr />
+        </div>
+      </div>
+      
+      <div class="row mt-4">
+        <div class="col-12 text-center">
+            <h3 class="text-secondary">Heróis e Lendas Brasileiras</h3>
+        </div>
+      </div>
+
+      <div class="row alinhamento-conteudo mt-4 mb-5 justify-content-center">
+        
+                <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+          <div class="card h-100 shadow text-center">
+            <a href="#" data-toggle="modal" data-target="#modalZumbi">
+              <img
+                class="card-img-top"
+                src="img/zumbi.jpg"
+                alt="Zumbi dos Palmares"
+              />
+            </a>
+            <div class="card-body">
+              <h4 class="card-title card-titulo-personalidade">Zumbi dos Palmares</h4>
+              <p class="card-text">
+                <small class="text-muted">Líder Quilombola (Brasil)</small>
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-dark"
+                data-toggle="modal"
+                data-target="#modalZumbi"
+              >
+                Ver Biografia
+              </button>
+            </div>
+          </div>
+        </div>
+        
+                <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+          <div class="card h-100 shadow text-center">
+            <a href="#" data-toggle="modal" data-target="#modalMariaFelipa">
+              <img
+                class="card-img-top"
+                src="img/felipa.jpg"
+                alt="Maria Felipa"
+              />
+            </a>
+            <div class="card-body">
+              <h4 class="card-title card-titulo-personalidade">Maria Felipa</h4>
+              <p class="card-text">
+                <small class="text-muted">Heroína da Independência (Brasil)</small
+                >
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-dark"
+                data-toggle="modal"
+                data-target="#modalMariaFelipa"
+              >
+                Ver Biografia
+              </button>
+            </div>
+          </div>
+        </div>
+        
+                <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+          <div class="card h-100 shadow text-center">
+            <a href="#" data-toggle="modal" data-target="#modalDandara">
+              <img
+                class="card-img-top"
+                src="img/dandara.jpg"
+                alt="Dandara dos Palmares"
+              />
+            </a>
+            <div class="card-body">
+              <h4 class="card-title card-titulo-personalidade">Dandara Palmares</h4>
+              <p class="card-text">
+                <small class="text-muted">Guerreira Quilombola (Brasil)</small>
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-dark"
+                data-toggle="modal"
+                data-target="#modalDandara"
+              >
+                Ver Biografia
+              </button>
+            </div>
+          </div>
+        </div>
+        
+                <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+          <div class="card h-100 shadow text-center">
+            <a href="#" data-toggle="modal" data-target="#modalLuisGama">
+              <img class="card-img-top" src="img/gama.jpg" alt="Luís Gama" />
+            </a>
+            <div class="card-body">
+              <h4 class="card-title card-titulo-personalidade">Luís Gama</h4>
+              <p class="card-text">
+                <small class="text-muted"
+                  ><p>Abolicionista e Advogado (Brasil)</p></small
+                >
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-dark"
+                data-toggle="modal"
+                data-target="#modalLuisGama"
+              >
+                Ver Biografia
+              </button>
+            </div>
+          </div>
+        </div>
+
+                <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+          <div class="card h-100 shadow text-center">
+            <a href="#" data-toggle="modal" data-target="#modalCarolina">
+              <img
+                class="card-img-top"
+                src="img/carolina.jpg"
+                alt="Carolina Maria de Jesus"
+              />
+            </a>
+            <div class="card-body">
+              <h4 class="card-title card-titulo-personalidade">Carolina M. Jesus</h4>
+              <p class="card-text">
+                <small class="text-muted">Escritora e Diarista (Brasil)</small>
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-dark"
+                data-toggle="modal"
+                data-target="#modalCarolina"
+              >
+                Ver Biografia
+              </button>
+            </div>
+          </div>
+        </div>
+
+                <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+          <div class="card h-100 shadow text-center">
+            <a href="#" data-toggle="modal" data-target="#modalMachado">
+              <img
+                class="card-img-top"
+                src="img/machado.png"
+                alt="Machado de Assis"
+              />
+            </a>
+            <div class="card-body">
+              <h4 class="card-title card-titulo-personalidade">Machado de Assis</h4>
+              <p class="card-text">
+                <small class="text-muted"
+                  >Escritor e Intelectual (Brasil)</small
+                >
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-dark"
+                data-toggle="modal"
+                data-target="#modalMachado"
+              >
+                Ver Biografia
+              </button>
+            </div>
+          </div>
+          </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalMiltonSantos">
+                    <img
+                        class="card-img-top"
+                        src="img/miltonsantos.jpg"
+                        alt="Milton Santos"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">Milton Santos</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Geógrafo e Intelectual (Brasil)</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalMiltonSantos"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalPele">
+                    <img
+                        class="card-img-top"
+                        src="img/pele.webp"
+                        alt="Edson Arantes do Nascimento (Pelé)"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">Pelé</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Rei do Futebol (Brasil)</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalPele"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalJoaoPulo">
+                    <img
+                        class="card-img-top"
+                        src="img/joaodopulo.jpeg"
+                        alt="João do Pulo"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">João do Pulo</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Atleta Olímpico (Brasil)</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalJoaoPulo"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalMenininha">
+                    <img
+                        class="card-img-top"
+                        src="img/menininha.jpg"
+                        alt="Mãe Menininha do Gantois"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">Menininha do Gantois</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Ialorixá e Líder Religiosa (Brasil)</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalMenininha"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalJoaozinho">
+                    <img
+                        class="card-img-top"
+                        src="img/joaozinhogomeia.jpg"
+                        alt="Joãozinho da Goméia"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">Joãozinho da Goméia</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Babalorixá e Artista (Brasil)</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalJoaozinho"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalNiloPecanha">
+                    <img
+                        class="card-img-top"
+                        src="img/nilopecanha.jpg"
+                        alt="Nilo Peçanha"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">Nilo Peçanha</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Ex-Presidente do Brasil</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalNiloPecanha"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-12 text-center mt-5">
+            <h3 class="text-secondary">Vozes Globais de Luta e Inspiração</h3>
+        </div>
+        
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalHarriet">
+                    <img
+                        class="card-img-top"
+                        src="img/harriet.jpg"
+                        alt="Harriet Tubman"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">Harriet Tubman</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Abolicionista e Ativista (EUA)</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalHarriet"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalDouglass">
+                    <img
+                        class="card-img-top"
+                        src="img/douglass.jpg"
+                        alt="Frederick Douglass"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">Frederick Douglass</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Abolicionista e Orador (EUA)</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalDouglass"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalSojourner">
+                    <img
+                        class="card-img-top"
+                        src="img/sojourner.jpg"
+                        alt="Sojourner Truth"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">Sojourner Truth</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Ativista e Oradora (EUA)</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalSojourner"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+            <div class="card h-100 shadow text-center">
+                <a href="#" data-toggle="modal" data-target="#modalMarley">
+                    <img
+                        class="card-img-top"
+                        src="img/marley.avif"
+                        alt="Bob Marley"
+                    />
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title card-titulo-personalidade">Bob Marley</h4>
+                    <p class="card-text">
+                        <small class="text-muted">Músico e Ativista (Jamaica)</small>
+                    </p>
+                    <button
+                        type="button"
+                        class="btn btn-sm btn-outline-dark"
+                        data-toggle="modal"
+                        data-target="#modalMarley"
+                    >
+                        Ver Biografia
+                    </button>
+                </div>
+            </div>
+        </div>
+
+                <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+          <div class="card h-100 shadow text-center">
+            <a href="#" data-toggle="modal" data-target="#modalKatherine">
+              <img
+                class="card-img-top"
+                src="img/katherine.jpg"
+                alt="Katherine Johnson"
+              />
+            </a>
+            <div class="card-body">
+              <h4 class="card-title card-titulo-personalidade">Katherine Johnson</h4>
+              <p class="card-text">
+                <small class="text-muted">Matemática e Cientista (EUA)</small>
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-dark"
+                data-toggle="modal"
+                data-target="#modalKatherine"
+              >
+                Ver Biografia
+              </button>
+            </div>
+          </div>
+        </div>
+
+                <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+          <div class="card h-100 shadow text-center">
+            <a href="#" data-toggle="modal" data-target="#modalFanon">
+              <img
+                class="card-img-top"
+                src="img/fanon.png"
+                alt="Frantz Fanon"
+              />
+            </a>
+            <div class="card-body">
+              <h4 class="card-title card-titulo-personalidade">Frantz Fanon</h4>
+              <p class="card-text">
+                <small class="text-muted"
+                  >Psiquiatra e Teórico Social (Caribe)</small
+                >
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-dark"
+                data-toggle="modal"
+                data-target="#modalFanon"
+              >
+                Ver Biografia
+              </button>
+            </div>
+          </div>
+        </div>
+
+                <div class="col-lg-4 col-md-4 col-sm-6 mb-4 card-col">
+          <div class="card h-100 shadow text-center">
+            <a href="#" data-toggle="modal" data-target="#modalChimamanda">
+              <img
+                class="card-img-top"
+                src="img/chimamanda.webp"
+                alt="Chimamanda Adichie"
+              />
+            </a>
+            <div class="card-body">
+              <h4 class="card-title card-titulo-personalidade">Chimamanda Adichie</h4>
+              <p class="card-text">
+                <small class="text-muted"
+                  >Escritora e Feminista (Nigéria)</small
+                >
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-dark"
+                data-toggle="modal"
+                data-target="#modalChimamanda"
+              >
+                Ver Biografia
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="row alinhamento-conteudo mt-5">
+        <div class="col-12 bg-dark text-light p-3 text-center">
+          <small
+            >&copy; 2025 Museu Digital Afro-Brasileiro. Projeto Autoral.</small
+          >
+        </div>
+      </div>
+    </div>
+    
+        <div
+      class="modal fade"
+      id="modalZumbi"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalZumbi"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalZumbi">
+              <p>Zumbi dos Palmares</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Líder da Resistência (Brasil):</strong> Zumbi dos Palmares (1655 - 1695) foi um dos grandes líderes 
+              militares e políticos do Quilombo dos Palmares, o maior e mais duradouro quilombo da história do Brasil 
+              Colonial.
+            </p>
+             <p>
+              Nascido livre, mas capturado e criado em um padre, Zumbi fugiu para Palmares aos 15 anos e ascendeu na liderança, sucedendo Ganga Zumba. Ele lutou pela libertação total de seu povo e se tornou o símbolo máximo da resistência negra à escravidão no Brasil. O dia de sua morte, 20 de Novembro, é celebrado como o Dia Nacional da Consciência Negra.</p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+        <div
+      class="modal fade"
+      id="modalMariaFelipa"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalFelipa"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalFelipa">
+              <p>Maria Felipa de Oliveira</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Heroína da Bahia (Brasil):</strong> Maria Felipa (1754? - 1873?) foi uma pescadora, marisqueira e capoeirista da Ilha de Itaparica, na Bahia. Ela é uma das grandes heroínas da 
+              Guerra de Independência da Bahia (1822-1823), que garantiu a consolidação da independência do Brasil.
+            </p>
+             <p>
+              Liderando um grupo de mais de 40 mulheres e homens (negros, índios e mestiços), Maria Felipa utilizou táticas de guerrilha, sendo seu ato mais famoso a sedução e posterior surra de um grupo de portugueses seguida pela 
+              queima de dez navios inimigos ancorados na Baía de Todos-os-Santos, enfraquecendo crucialmente as forças coloniais.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+        <div
+      class="modal fade"
+      id="modalDandara"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalDandara"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalDandara">
+              <p>Dandara dos Palmares</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Guerreira e Estrategista (Brasil):</strong> Figura histórica e lendária, Dandara foi esposa de Zumbi e uma das mais importantes guerreiras e estrategistas do 
+              Quilombo dos Palmares. Diferente das narrativas que a colocam apenas como "esposa de", Dandara era conhecida por sua perícia na caça e na luta, além de dominar técnicas de capoeira.
+            </p>
+             <p>
+              Ela participou ativamente dos conselhos e das expedições de defesa. Sua resistência ao reestabelecimento da escravidão era inegociável. Após ser capturada em 1694, 
+              Dandara preferiu tirar a própria vida a retornar à escravidão, tornando-se um símbolo eterno da força e intransigência na luta pela liberdade feminina e racial.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+        <div
+      class="modal fade"
+      id="modalLuisGama"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalGama"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalGama"><p>Luís Gama</p></h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Gigante do Abolicionismo (Brasil):</strong> Nascido de mãe 
+              livre (Luísa Mahin) e vendido como escravo aos 10 anos, Luís Gama 
+              (1830 - 1882) escapou, se alfabetizou e, por meio do autodidatismo, 
+              se tornou um dos maiores advogados da história brasileira, sem nunca ter tido um diploma oficial.
+            </p>
+            <p>
+              Sua principal arma era a lei, usando a jurisprudência para libertar mais de 500 escravizados ilegalmente 
+              detidos. Além de advogado, foi jornalista e poeta satírico, utilizando a imprensa para denunciar a hipocrisia 
+              da elite imperial e o crime da escravidão. Sua vida é um testamento do poder da educação e da luta jurídica 
+              na emancipação negra.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+        <div
+      class="modal fade"
+      id="modalCarolina"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalCarolina"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalCarolina">
+              <p>Carolina Maria de Jesus</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>A Voz da Favela (Brasil):</strong> Carolina Maria de Jesus (1914 - 1977) foi uma escritora mineira 
+              que viveu grande parte da vida como catadora de papel e diarista na Favela do Canindé (São Paulo), onde 
+              criou seus três filhos.
+            </p>
+             <p>
+              Seu livro, "Quarto de Despejo: Diário de uma Favelada", publicado em 1960 e traduzido para 13 idiomas, 
+              é um dos relatos mais importantes da literatura mundial, expondo a pobreza extrema, a fome e a desigualdade 
+              social no Brasil sob a perspectiva crua e poética de uma mulher negra, marginalizada e intelectual. Ela se 
+              tornou um símbolo de resistência literária e social.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+        <div
+      class="modal fade"
+      id="modalMachado"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalMachado"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalMachado">
+              <p>Machado de Assis</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>O Bruxo do Cosme Velho (Brasil):</strong> Joaquim Maria Machado de Assis (1839 - 1908) é unanimemente 
+              considerado o maior nome da literatura brasileira e um mestre do Realismo. Foi fundador e primeiro presidente 
+              da Academia Brasileira de Letras.
+            </p>
+             <p>
+              Sua origem, sendo neto de escravizados e descrito como "mulato" em documentos da época, foi sistematicamente 
+              ignorada ou embranquecida por obituários e pela elite intelectual do século XX. O debate sobre sua identidade 
+              negra é crucial para reinterpretar sua obra e sua sutil, mas profunda, crítica à estrutura social, política e 
+              racial do Brasil imperial.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalMiltonSantos"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalMiltonSantos"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalMiltonSantos">
+              <p>Milton Santos</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Geógrafo e Intelectual (Brasil):</strong> Milton Santos (1926 – 2001) é considerado um dos maiores 
+              geógrafos do mundo e o maior pensador negro do Brasil. Intelectual de origem baiana, foi o primeiro e único 
+              latino-americano a receber o prêmio Vautrin Lud (o "Nobel da Geografia"), em 1994.
+            </p>
+             <p>
+              Suas obras revolucionaram o pensamento geográfico, especialmente a crítica à globalização e a análise do 
+              espaço geográfico no Terceiro Mundo. Conceitos como o "espaço de cidadania" e o "cidadão de papel" expõem as 
+              desigualdades e a marginalização, tornando-o uma referência na luta contra a exclusão social e racial.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalPele"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalPele"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalPele">
+              <p>Edson Arantes do Nascimento, Pelé</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Rei do Futebol (Brasil):</strong> Edson Arantes do Nascimento (1940 – 2022), mundialmente conhecido 
+              como Pelé, é considerado o maior atleta de todos os tempos. Sua carreira inclui o recorde de 1.281 gols e 
+              três títulos da Copa do Mundo (1958, 1962, 1970).
+            </p>
+             <p>
+              Vindo de uma origem humilde em Minas Gerais, Pelé transformou o futebol e a percepção do atleta negro no 
+              cenário global. Sua genialidade e sucesso estrondoso serviram como um poderoso símbolo de orgulho e potencial 
+              negro para o Brasil e para a Diáspora, provando a excelência negra no palco mundial.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalJoaoPulo"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalJoaoPulo"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalJoaoPulo">
+              <p>João Carlos de Oliveira, João do Pulo</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Atleta Olímpico (Brasil):</strong> João Carlos de Oliveira (1954 – 1999) foi um dos maiores nomes do 
+              atletismo brasileiro e mundial. É famoso por ter quebrado o recorde mundial do salto triplo em 1975, com a 
+              impressionante marca de 17,89 metros.
+            </p>
+             <p>
+              Ele conquistou duas medalhas de bronze olímpicas (1976 e 1980) e se tornou um ícone de dedicação e superação. 
+              Sua performance inspirou uma geração de atletas, e sua história de vida e luta, marcada pelo grave acidente 
+              que encerrou prematuramente sua carreira, ressalta a resiliência do povo negro no esporte.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalMenininha"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalMenininha"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalMenininha">
+              <p>Mãe Menininha do Gantois</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Ialorixá e Líder Religiosa (Brasil):</strong> Maria Escolástica da Conceição Nazaré (1894 – 1986), 
+              A baiana conhecida como Mãe Menininha, foi uma das mais influentes e amadas Ialorixás (mãe de santo) do 
+              Candomblé brasileiro. Ela liderou o famoso terreiro Ilê Axé Iyá Omin Iyamassê, o Gantois, em Salvador, 
+              por 64 anos.
+            </p>
+             <p>
+              Sua liderança foi fundamental na luta contra a repressão policial e religiosa, ajudando a garantir o respeito 
+              e a visibilidade das religiões de matriz africana. Mãe Menininha se tornou um símbolo de fé, resistência 
+              cultural e tolerância religiosa no país, sendo reverenciada por pessoas de todas as classes sociais, incluindo
+              artistas e intelectuais.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalJoaozinho"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalJoaozinho"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalJoaozinho">
+              <p>Joãozinho da Goméia</p>
+            </b></h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Babalorixá e Artista (Brasil):</strong> João Alves Torres Filho (1914 – 1971), o Joãozinho da Goméia, 
+              foi um Babalorixá (pai de santo) baiano que se mudou para o Rio de Janeiro. Conhecido por seu estilo 
+              extravagante, seus grandes festejos e sua ousadia em desafiar tabus sociais e sexuais.
+            </p>
+             <p>
+              Ele foi um dos responsáveis por levar o Candomblé para os holofotes, atraindo artistas e figuras da alta 
+              sociedade para seu terreiro. Sua importância reside na abertura e na desmarginalização das religiões 
+              africanas no centro-sul do país, usando o carisma e a cultura como ferramentas de afirmação negra.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalNiloPecanha"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalNiloPecanha"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalNiloPecanha">
+              <p>Nilo Peçanha</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Ex-Presidente do Brasil:</strong> Nilo Peçanha (1867 – 1924) foi um político, advogado e o sétimo 
+              Presidente do Brasil (1909–1910). Nascido no Rio de Janeiro, sua ascendência negra/mulata foi um fato de 
+              notória polêmica na época e ativamente obscurecida pela historiografia oficial durante décadas.
+            </p>
+             <p>
+              Durante seu breve mandato, ele criou o Ministério da Agricultura, Indústria e Comércio e expandiu a educação 
+              técnica e profissional. Sua trajetória na mais alta posição de poder da República Velha é um poderoso, embora 
+              silenciado, lembrete da participação negra na elite política e da histórica tentativa de branqueamento dos 
+              líderes nacionais.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalHarriet"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalHarriet"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalHarriet">
+              <p>Harriet Tubman</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Líder da Underground Railroad (EUA):</strong> Harriet Tubman (c. 1822 - 1913) foi uma abolicionista, 
+              ativista social e espiã durante a Guerra Civil Americana. Nascida escrava, ela fugiu e retornou ao sul 
+              repetidamente para guiar mais de 70 famílias escravizadas para a liberdade através da rede clandestina 
+              conhecida como Underground Railroad.
+            </p>
+             <p>
+              Representatividade Afro-Brasileira: Tubman é um símbolo global de coragem, estratégia e resistência. 
+              Sua história ressoa com a tradição dos quilombos e líderes de fugas no Brasil, reforçando a narrativa de que 
+              a liberdade é conquistada pela ação direta e pela organização comunitária.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalDouglass"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalDouglass"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalDouglass">
+              <p>Frederick Douglass</p>
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Orador e Intelectual (EUA):</strong> Frederick Douglass (1818 – 1895) foi um abolicionista, orador, 
+              escritor e estadista americano. Nascido escravo, ele se tornou um dos mais influentes intelectuais do 
+              século XIX. Sua autobiografia, "Narrativa da Vida de Frederick Douglass, um Escravo Americano", é um clássico.
+            </p>
+             <p>
+              Representatividade Afro-Brasileira: Douglass é um modelo para a importância da auto-educação e da retórica 
+              como armas contra a opressão. Seu trabalho inspirou abolicionistas brasileiros como Luís Gama, que usou o 
+              poder das palavras e da lei para desmantelar a escravidão, provando que o conhecimento e a voz são ferramentas 
+              de emancipação.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalSojourner"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalSojourner"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalSojourner">Sojourner Truth</h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Abolicionista e Feminista (EUA):</strong> Sojourner Truth (nascida Isabella Baumfree, c. 1797 – 1883) 
+              foi uma ativista americana, nascida escrava, que se tornou uma fervorosa defensora da abolição e dos direitos 
+              das mulheres.
+            </p>
+             <p>
+              Seu famoso discurso "Ain't I a Woman?" (Eu Não Sou uma Mulher?) em 1851 articulou a dupla opressão sofrida 
+              pelas mulheres negras. Representatividade Afro-Brasileira: Sojourner Truth é uma figura central para o 
+              Feminismo Negro brasileiro, pois personifica a intersecção da luta contra o racismo e o machismo, ecoando as 
+              experiências das mulheres negras brasileiras que enfrentam opressões multidimensionais.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalMarley"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalMarley"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalMarley">Bob Marley</h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Músico e Embaixador do Reggae (Jamaica):</strong> Robert Nesta Marley (1945 – 1981) foi um cantor, 
+              compositor e músico jamaicano. Ele é o ícone mais famoso do reggae e da cultura rastafári, utilizando sua 
+              música como uma plataforma para a unidade panafricana, a luta contra o colonialismo e a opressão social.
+            </p>
+             <p>
+              Representatividade Afro-Brasileira: Marley teve um impacto cultural massivo no Brasil, especialmente na 
+              Bahia e no Maranhão (a "Jamaica Brasileira"), onde o reggae se estabeleceu como um movimento cultural e 
+              político de grande relevância. Sua mensagem de resistência e consciência negra ressoou profundamente, 
+              tornando-o um símbolo musical da diáspora africana e da busca por dignidade.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+      <div
+      class="modal fade"
+      id="modalKatherine"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalKatherine"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalKatherine">Katherine Johnson</h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Calculadora Humana (EUA):</strong> Katherine Johnson (1918 - 2020) foi uma matemática afro-americana 
+              fundamental para a NASA. Em um período de intensa segregação racial e de gênero, ela realizou os cálculos 
+              complexos de trajetória orbital para o Projeto Mercury e verificou as equações usadas no voo da Apollo 11 
+              que levou o homem à Lua.
+            </p>
+             <p>
+              Representatividade para o Brasil: Johnson é uma poderosa representação da excelência negra nas ciências, 
+              uma área onde a visibilidade negra ainda é limitada. Sua história, de superar a segregação e provar sua 
+              genialidade, inspira o combate ao racismo e a valorização de talentos negros nas áreas de STEM (Ciência, 
+              Tecnologia, Engenharia e Matemática) no Brasil.
+
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+        <div
+      class="modal fade"
+      id="modalFanon"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalFanon"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalFanon">Frantz Fanon</h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Teórico da Descolonização (Martinica/Caribe):</strong>Frantz Fanon (1925 – 1961) foi um psiquiatra e 
+              filósofo social cujas obras ("Pele Negra, Máscaras Brancas" e "Os Condenados da Terra") se tornaram marcos 
+              no estudo do colonialismo, da descolonização e da psicopatologia da opressão.
+            </p>
+             <p>
+              Representatividade Afro-Brasileira: O trabalho de Fanon é fundamental para o entendimento do impacto 
+              psicológico e social do racismo estrutural e do processo de "mascaramento" cultural em sociedades 
+              pós-coloniais como o Brasil. Seus estudos sobre a alienação e a necessidade de descolonização mental 
+              são pilares para o movimento negro intelectual brasileiro.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+        <div
+      class="modal fade"
+      id="modalChimamanda"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="tituloModalChimamanda"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="tituloModalChimamanda">Chimamanda Ngozi Adichie</h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Fechar"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>
+              <strong>Voz Contemporânea (Nigéria/África):</strong> Chimamanda Ngozi Adichie (nascida em 1977) é uma 
+              aclamada escritora nigeriana e palestrante. Seus romances, como "Americanah" e "Meio Sol Amarelo", 
+              exploram temas de identidade, raça, feminismo e imigração com profundidade.
+            </p>
+             <p>
+              Representatividade Afro-Brasileira: Seu trabalho, especialmente o ensaio "O perigo de uma história única", 
+              é amplamente utilizado no Brasil para discutir a importância da pluralidade de narrativas e o combate à 
+              hegemonia cultural. Ela é uma voz moderna que conecta as experiências africanas e afro-diaspóricas, sendo 
+              uma forte referência para o feminismo negro e a literatura contemporânea brasileira.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+      integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+      crossorigin="anonymous"
+    ></script>
+    <script src="bootstrap/js/bootstrap.js"></script>
+  </body>
+</html>

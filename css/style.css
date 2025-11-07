@@ -1,0 +1,789 @@
+/* ARQUIVO: css/style.css - Versão Otimizada para Museu e Exercícios */
+
+/* ================================================= */
+/* 1. REGRAS GERAIS E FONTES DO MUSEU DIGITAL        */
+/* ================================================= */
+
+body {
+  font-family: "Georgia", serif; /* Fonte mais clássica e autoral */
+  text-align: justify;
+  background-color: #f4f4f4; /* Fundo cinza claro */
+  color: #33271a; /* Cor de texto padrão: Marrom Escuro */
+}
+
+/* CLASSE DE ALINHAMENTO (Para usar no Bootstrap 'row') */
+.alinhamento-conteudo {
+  margin-left: 2cm;
+  margin-right: 2cm;
+}
+
+/* 2. ESTILOS DA BARRA DE NAVEGAÇÃO (#menu) - ADAPTADO PARA BOOTSTRAP */
+#menu {
+  margin-top: 0cm;
+  margin-left: 2cm;
+  margin-right: 2cm;
+  margin-bottom: 0.5cm;
+  padding: 15px 2%;
+  border-radius: 10px;
+  background-color: #33271a !important; /* MUSEU: Marrom escuro forte */
+}
+
+/* Cores dos Links no Navbar */
+.navbar-brand,
+.nav-link,
+.dropdown-item {
+  color: #d68e2d !important; /* MUSEU: Ouro/Bege no texto */
+}
+
+/* Item ativo ou hover - ESSENCIAL PARA O BOOTSTRAP FUNCIONAR */
+.navbar-nav .nav-item.active .nav-link,
+.navbar-nav .nav-link:hover,
+.dropdown-item.active,
+.dropdown-item:active {
+  color: white !important; /* Cor branca para o link ativo/hover */
+  background-color: rgba(30, 132, 73, 0.2); /* Sutil transparência verde */
+  border-radius: 5px;
+}
+
+/* 3. ESTILIZAÇÃO PARA TÍTULOS */
+h1,
+h2,
+h3 {
+  text-align: center;
+  color: #33271a;
+  margin-bottom: 15px;
+  padding-top: 10px;
+  padding-bottom: 5px;
+  border-bottom: 3px solid #d68e2d; /* MUSEU: Linha de destaque Ouro/Bege */
+}
+
+/* Regra da Professora para H1 em blocos de cálculo */
+section h1 {
+  color: white; /* Mantém o H1 branco dentro dos blocos coloridos */
+  border-bottom: none;
+}
+
+/* 4. ESTILOS DE CARDS (MUSEU) */
+.card {
+  border: 1px solid #d68e2d;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(51, 39, 26, 0.2);
+}
+
+.card-titulo-personalidade {
+  font-weight: bold;
+  color: #1e8449; /* MUSEU: Título do Card em Verde Esmeralda */
+}
+
+/* 5. REGRAS GERAIS PARA TAGS (Professora) */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Estilo para Media Object (MUSEU) */
+.media img {
+  border: 3px solid #d68e2d; /* Borda dourada nas imagens pequenas */
+  object-fit: cover;
+}
+
+/* ================================================= */
+/* 6. REGRAS DE CORES E FORMULÁRIO (PROFESSORA)      */
+/* ================================================= */
+
+section {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Classes de Cores para Exercícios */
+.pares {
+  border: 3px solid #ffcc88;
+  background-color: #5599cc;
+}
+.calculadora {
+  border: 3px solid #5599cc;
+  background-color: #ffcc88;
+}
+.imc {
+  border: 3px solid #060f8d;
+  background-color: #cc88dd;
+}
+
+.cor1 {
+  background-color: #ffcc80;
+  text-align: justify;
+  color: blue;
+}
+
+.cor2 {
+  background-color: #ccff88;
+  text-align: justify;
+  color: #bb88cc;
+}
+
+/* Estilos de Formulário */
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: white;
+  font-weight: bold; /* Adicionado para clareza */
+}
+input,
+select,
+button {
+  margin-bottom: 15px;
+  width: 100%; /* Deixa os campos de formulário maiores */
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+  background-color: #1e8449; /* MUSEU: Cor de botão */
+  color: white;
+  border: 1px solid #1e8449;
+}
+
+/* ================================================= */
+/* 7. REGRAS PARA CARROSSEL (LIMITADOR DE ALTURA)    */
+/* ================================================= */
+
+/* 7.1. Limita a altura do contêiner interno do carrossel */
+#carrosselPrincipal .carousel-inner {
+  /* Define a altura máxima como 60% da altura da janela. 
+       Isso resolve o problema de imagens grandes. */
+  max-height: 32vh;
+  /* Garante que o conteúdo que extrapola o max-height seja cortado */
+  overflow: hidden;
+}
+
+/* 7.2. Força as imagens a preencherem essa altura restrita */
+#carrosselPrincipal .carousel-item img {
+  /* Ocupa a altura limitada pelo pai (.carousel-inner) */
+  height: 100%;
+  /* Faz a imagem 'cobrir' a área do contêiner, cortando as bordas. 
+       Isso evita distorção da imagem. */
+  object-fit: cover;
+  /* Garante que a imagem se comporte como um bloco para o object-fit funcionar */
+  display: block;
+}
+
+/* 7.3. Ajuste para Telas Pequenas (Celulares) */
+@media (max-width: 256px) {
+  #carrosselPrincipal .carousel-inner {
+    /* Reduz a altura para 45% da tela em dispositivos móveis para melhor visualização */
+    max-height: 25vh;
+  }
+}
+
+/* css/style.css */
+
+.img-card-personalizada {
+  /* Define uma altura máxima, para que a imagem não fique muito grande */
+  max-height: 230px; /* Altere este valor (200px) como desejar */
+  /* Garante que a imagem se ajuste dentro dessa altura máxima sem distorção */
+  object-fit: cover;
+  /* Centraliza a imagem no espaço do card (útil se o object-fit for 'cover') */
+  width: 100%;
+}
+
+/* =======================================
+   ESTILOS VISUAIS PARA TEMA AFRICANO (Aplicado em body)
+   ======================================= */
+
+/* Estilo do Body (Fundo Kente/Africano) */
+body {
+  /* Cores de base para o padrão: Ouro, Vermelho, Verde, Azul */
+  background-color: #f0f0f0;
+
+  /* Criação do padrão geométrico repetitivo simulando tecidos africanos */
+  background-image: repeating-linear-gradient(
+    45deg,
+    #fbc02d,
+    /* Amarelo/Ouro vibrante */ #fbc02d 20px,
+    #d32f2f 20px,
+    /* Vermelho forte */ #d32f2f 40px,
+    #388e3c 40px,
+    /* Verde esmeralda */ #388e3c 60px,
+    #1976d2 60px,
+    /* Azul royal */ #1976d2 80px
+  );
+  background-size: 80px 80px;
+  background-attachment: fixed;
+}
+
+/* Fundo para as áreas de texto para garantir a leitura sobre o fundo colorido */
+.alinhamento-conteudo h2,
+.alinhamento-conteudo p {
+  /* Removido o background-color: rgba(255, 255, 255, 0.8);
+       da página musica.html porque a seção inteira já está com bg-white */
+  padding: 10px 0;
+}
+
+/* Estilo para os botões primários para combinar com o tema (usando Amarelo/Ouro) */
+.btn-primary {
+  background-color: #fbc02d !important; /* Amarelo/Ouro */
+  border-color: #fbc02d !important;
+  color: #333 !important; /* Texto escuro para contraste */
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #f9a825 !important; /* Tonalidade um pouco mais escura no hover */
+  border-color: #f9a825 !important;
+}
+
+/* =======================================
+   ESTILOS VISUAIS PARA TEMA AFRICANO (Aplicado em body)
+   ======================================= */
+
+/* Estilo do Body (Fundo Kente/Africano) */
+body {
+  /* Cores de base para o padrão: Ouro, Vermelho, Verde, Azul */
+  background-color: #f0f0f0;
+
+  /* Criação do padrão geométrico repetitivo simulando tecidos africanos */
+  background-image: repeating-linear-gradient(
+    45deg,
+    #fbc02d,
+    /* Amarelo/Ouro vibrante */ #fbc02d 20px,
+    #d32f2f 20px,
+    /* Vermelho forte */ #d32f2f 40px,
+    #388e3c 40px,
+    /* Verde esmeralda */ #388e3c 60px,
+    #1976d2 60px,
+    /* Azul royal */ #1976d2 80px
+  );
+  background-size: 80px 80px;
+  background-attachment: fixed;
+}
+
+/* Fundo para as áreas de texto do cabeçalho principal */
+.alinhamento-conteudo .col-12.text-center {
+  background-color: rgba(
+    255,
+    215,
+    0,
+    0.7
+  ); /* Amarelo dourado suave com 70% de opacidade */
+  padding: 20px; /* Mais padding para um visual mais completo */
+  border-radius: 8px; /* Cantos levemente arredondados */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra sutil para profundidade */
+  margin-bottom: 20px; /* Espaço abaixo da seção */
+  border: 2px solid #fbc02d; /* Borda da cor do tema para destacar */
+}
+
+/* Garante que o texto dentro dessa seção seja bem legível */
+.alinhamento-conteudo .col-12.text-center h2,
+.alinhamento-conteudo .col-12.text-center p {
+  color: #333; /* Cor do texto mais escura para contraste */
+}
+
+/* Estilo para os botões primários para combinar com o tema (usando Amarelo/Ouro) */
+.btn-primary {
+  background-color: #fbc02d !important; /* Amarelo/Ouro */
+  border-color: #fbc02d !important;
+  color: #333 !important; /* Texto escuro para contraste */
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #f9a825 !important; /* Tonalidade um pouco mais escura no hover */
+  border-color: #f9a825 !important;
+}
+
+/* =======================================
+   ESTILOS ESPECÍFICOS: CAPOEIRA
+   ======================================= */
+
+/* Estilo do Cabeçalho da Capoeira (fundo temático verde escuro/verde militar) */
+#cabecalho-capoeira .col-12 {
+  background-color: #388e3c !important; /* Verde esmeralda forte */
+  color: #ffeb3b !important; /* Texto em amarelo ouro para contraste */
+  padding: 25px !important;
+  border-radius: 10px !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  border: 3px solid #ffeb3b; /* Borda de ouro */
+}
+
+#cabecalho-capoeira h2 {
+  color: #ffeb3b !important;
+  font-weight: 700;
+}
+
+#cabecalho-capoeira hr {
+  background-color: #ffeb3b;
+}
+
+/* Garante que os parágrafos e textos sigam a cor escura e sejam legíveis */
+#conteudo-capoeira p {
+  color: #333;
+}
+
+/* Estilo para os títulos de seção para destacar o tema verde */
+.titulo-secao-capoeira {
+  color: #388e3c; /* Cor do texto em verde */
+  border-bottom: 3px solid #388e3c !important;
+  padding-bottom: 5px;
+  font-weight: 600;
+}
+
+/* Estilo para os títulos internos (O Berimbau, A Roda) */
+.subtitulo-capoeira {
+  color: #1976d2; /* Azul royal para um contraste marcante */
+  font-weight: 500;
+}
+
+/* Estilo para os cards de instrumentos (media object) */
+.card-instrumento {
+  background-color: #f8f9fa; /* Fundo cinza muito claro para destaque sutil */
+  border-left: 5px solid #fbc02d !important; /* Borda lateral dourada */
+}
+
+/* Estilo para as imagens arredondadas de instrumentos */
+.img-instrumento {
+  border: 3px solid #388e3c; /* Borda verde esmeralda para as imagens */
+}
+
+/* =======================================
+   ESTILOS ESPECÍFICOS: CAPOEIRA (Ajustes de Espaçamento)
+   ======================================= */
+
+/* Ajuste o espaçamento interno do corpo de texto do instrumento para dar mais respiro */
+.card-instrumento .media-body {
+  padding-left: 5px; /* Adiciona 10 pixels de espaçamento à esquerda */
+  padding-top: 5px; /* Adiciona um pouco de espaçamento no topo para alinhar melhor o texto */
+}
+
+/* =======================================
+   ESTILOS ESPECÍFICOS: CULINÁRIA
+   ======================================= */
+
+/* Cor principal da Culinária: Laranja Azedo/Azeite de Dendê */
+:root {
+  --cor-dende: #ff8c00; /* Laranja escuro / Dendê */
+  --cor-dende-claro: #ffb74d; /* Laranja claro */
+  --cor-dende-contraste: #8b0000; /* Vermelho escuro / Cor do feijão fradinho */
+}
+
+/* Estilo do Cabeçalho da Culinária (fundo temático Laranja Escuro) */
+#cabecalho-culinaria .col-12 {
+  background-color: var(--cor-dende) !important; /* Laranja Escuro/Dendê */
+  color: white !important; /* Texto branco para contraste */
+  padding: 25px !important;
+  border-radius: 10px !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  border: 3px solid var(--cor-dende-contraste); /* Borda Vermelho Escuro */
+}
+
+#cabecalho-culinaria h2 {
+  color: white !important;
+  font-weight: 700;
+}
+
+#cabecalho-culinaria hr {
+  background-color: white;
+}
+
+/* Estilo para os títulos de seção para destacar o tema Dendê */
+.titulo-secao-culinaria {
+  color: var(--cor-dende-contraste); /* Cor do texto em Vermelho Escuro */
+  border-bottom: 3px solid var(--cor-dende-contraste) !important;
+  padding-bottom: 5px;
+  font-weight: 600;
+}
+
+/* Estilo para os títulos internos (Acarajé, Moqueca) */
+.subtitulo-culinaria {
+  color: var(--cor-dende); /* Laranja Dendê */
+  font-weight: 500;
+}
+
+/* Estilo para os cards de pratos (media object) */
+.card-culinaria {
+  background-color: #fffaf0; /* Fundo Bege muito claro para destaque sutil */
+  border-left: 5px solid var(--cor-dende-claro) !important; /* Borda lateral Laranja Claro */
+}
+
+/* Estilo para as imagens arredondadas dos pratos */
+.img-culinaria {
+  border: 3px solid var(--cor-dende-contraste); /* Borda Vermelho Escuro para as imagens */
+}
+
+/* Ajuste o espaçamento interno do corpo de texto do prato para dar mais respiro */
+.card-culinaria .media-body {
+  padding-left: 10px;
+  padding-top: 5px;
+}
+
+/* =======================================
+   ESTILOS ESPECÍFICOS: ACERVO / COLEÇÕES
+   ======================================= */
+
+/* Cores principais da seção: Verde Esmeralda e Marrom Sépia (Documento) */
+:root {
+  --cor-documento: #b8860b; /* Amarelo/Ouro Velho */
+  --cor-acervo-fundo: #f5f5dc; /* Bege Claro / Papel antigo */
+  --cor-acervo-titulo: #2e8b57; /* Verde Mar Escuro / Esmeralda */
+}
+
+/* 1. Estilo do Cabeçalho de Acervo */
+#cabecalho-acervo .col-12 {
+  background-color: var(
+    --cor-acervo-titulo
+  ) !important; /* Verde Esmeralda Escuro */
+  color: white !important;
+  padding: 25px !important;
+  border-radius: 10px !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  border: 3px solid var(--cor-documento); /* Borda Ouro Velho */
+}
+
+#cabecalho-acervo h2 {
+  color: var(--cor-documento) !important;
+  font-weight: 700;
+}
+
+#cabecalho-acervo hr {
+  background-color: var(--cor-documento);
+}
+
+/* 2. Estilo para os cards de coleções (O ajuste que você pediu!) */
+.acervo-card {
+  border: 1px solid #ddd;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background-color: var(
+    --cor-acervo-fundo
+  ) !important; /* Fundo Bege/Papel Suave */
+  border-radius: 10px !important;
+}
+
+.acervo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  border-color: var(--cor-acervo-titulo);
+}
+
+/* 3. Ajuste de altura e cor do título e texto */
+.card-titulo-acervo {
+  color: var(--cor-acervo-titulo); /* Título em Verde Esmeralda */
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  height: 50px; /* Altura fixa para títulos, garantindo alinhamento */
+  overflow: hidden;
+}
+
+.resumo-acervo {
+  font-size: 0.95em;
+  min-height: 80px; /* Altura fixa para resumo, resolvendo o espaço em branco */
+  overflow: hidden;
+}
+
+/* 4. Estilo para o botão */
+.btn-acervo {
+  background-color: var(--cor-documento) !important; /* Ouro Velho/Sépia */
+  border-color: var(--cor-documento) !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+.btn-acervo:hover {
+  background-color: var(--cor-acervo-titulo) !important;
+  border-color: var(--cor-acervo-titulo) !important;
+  color: var(--cor-documento) !important;
+}
+
+/* Definição de altura fixa para as imagens dentro dos cards do Acervo */
+.img-card-acervo {
+  /* Define uma altura máxima para a imagem */
+  height: 180px;
+  /* Garante que a imagem preencha a largura total do card */
+  width: 100%;
+  /* Faz com que a imagem cubra o espaço sem esticar, cortando as bordas se necessário */
+  object-fit: cover;
+  /* Adiciona uma pequena margem inferior para separar a imagem do corpo do card */
+  margin-bottom: 5px;
+}
+
+/* =======================================
+   ESTILOS ESPECÍFICOS: ACERVO / COLEÇÕES
+   ======================================= */
+
+/* Cores principais da seção: Verde Esmeralda e Marrom Sépia (Documento) */
+:root {
+  --cor-documento: #b8860b; /* Amarelo/Ouro Velho */
+  --cor-acervo-fundo: #f5f5dc; /* Bege Claro / Papel antigo */
+  --cor-acervo-titulo: #2e8b57; /* Verde Mar Escuro / Esmeralda */
+
+  /* Cores para PERSONALIDADES */
+  --cor-p-borda: #b8860b; /* Amarelo/Ouro Velho */
+  --cor-p-titulo: #2e8b57; /* Verde Esmeralda */
+  --cor-p-fundo: #fbf8e9; /* Amarelado/Creme Leve (Para o fundo do card) */
+}
+
+/* 1. Estilo do Cabeçalho de Acervo */
+#cabecalho-acervo .col-12 {
+  background-color: var(
+    --cor-acervo-titulo
+  ) !important; /* Verde Esmeralda Escuro */
+  color: white !important;
+  padding: 25px !important;
+  border-radius: 10px !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  border: 3px solid var(--cor-documento); /* Borda Ouro Velho */
+}
+
+#cabecalho-acervo h2 {
+  color: var(--cor-documento) !important;
+  font-weight: 700;
+}
+
+#cabecalho-acervo hr {
+  background-color: var(--cor-documento);
+}
+
+/* 2. Estilo para os cards de coleções */
+.acervo-card {
+  border: 1px solid #ddd;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background-color: var(
+    --cor-acervo-fundo
+  ) !important; /* Fundo Bege/Papel Suave */
+  border-radius: 10px !important;
+}
+
+.acervo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  border-color: var(--cor-acervo-titulo);
+}
+
+/* 3. Ajuste de altura e cor do título e texto do ACERVO */
+.card-titulo-acervo {
+  color: var(--cor-acervo-titulo); /* Título em Verde Esmeralda */
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  height: 50px; /* Altura fixa para títulos, garantindo alinhamento */
+  overflow: hidden;
+}
+
+.resumo-acervo {
+  font-size: 0.95em;
+  min-height: 80px; /* Altura fixa para resumo, resolvendo o espaço em branco */
+  overflow: hidden;
+}
+
+/* 4. Estilo para o botão do ACERVO */
+.btn-acervo {
+  background-color: var(--cor-documento) !important; /* Ouro Velho/Sépia */
+  border-color: var(--cor-documento) !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+.btn-acervo:hover {
+  background-color: var(--cor-acervo-titulo) !important;
+  border-color: var(--cor-acervo-titulo) !important;
+  color: var(--cor-documento) !important;
+}
+
+/* Definição de altura fixa para as imagens dentro dos cards do Acervo */
+.img-card-acervo {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+/* =======================================
+   ESTILOS ESPECÍFICOS: ACERVO / COLEÇÕES
+   ======================================= */
+
+/* Cores principais da seção: Verde Esmeralda e Marrom Sépia (Documento) */
+:root {
+  --cor-documento: #b8860b; /* Amarelo/Ouro Velho */
+  --cor-acervo-fundo: #f5f5dc; /* Bege Claro / Papel antigo */
+  --cor-acervo-titulo: #2e8b57; /* Verde Mar Escuro / Esmeralda */
+
+  /* Cores para PERSONALIDADES */
+  --cor-p-borda: #b8860b; /* Amarelo/Ouro Velho */
+  --cor-p-titulo: #2e8b57; /* Verde Esmeralda */
+  --cor-p-fundo: #fbf8e9; /* Amarelado/Creme Leve (Para o fundo do card) */
+}
+
+/* 1. Estilo do Cabeçalho de Acervo */
+#cabecalho-acervo .col-12 {
+  background-color: var(
+    --cor-acervo-titulo
+  ) !important; /* Verde Esmeralda Escuro */
+  color: white !important;
+  padding: 25px !important;
+  border-radius: 10px !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  border: 3px solid var(--cor-documento); /* Borda Ouro Velho */
+}
+
+#cabecalho-acervo h2 {
+  color: var(--cor-documento) !important;
+  font-weight: 700;
+}
+
+#cabecalho-acervo hr {
+  background-color: var(--cor-documento);
+}
+
+/* 2. Estilo para os cards de coleções */
+.acervo-card {
+  border: 1px solid #ddd;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background-color: var(
+    --cor-acervo-fundo
+  ) !important; /* Fundo Bege/Papel Suave */
+  border-radius: 10px !important;
+}
+
+.acervo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  border-color: var(--cor-acervo-titulo);
+}
+
+/* 3. Ajuste de altura e cor do título e texto do ACERVO */
+.card-titulo-acervo {
+  color: var(--cor-acervo-titulo); /* Título em Verde Esmeralda */
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  height: 50px; /* Altura fixa para títulos, garantindo alinhamento */
+  overflow: hidden;
+}
+
+.resumo-acervo {
+  font-size: 0.95em;
+  min-height: 80px; /* Altura fixa para resumo, resolvendo o espaço em branco */
+  overflow: hidden;
+}
+
+/* 4. Estilo para o botão do ACERVO */
+.btn-acervo {
+  background-color: var(--cor-documento) !important; /* Ouro Velho/Sépia */
+  border-color: var(--cor-documento) !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+.btn-acervo:hover {
+  background-color: var(--cor-acervo-titulo) !important;
+  border-color: var(--cor-acervo-titulo) !important;
+  color: var(--cor-documento) !important;
+}
+
+/* Definição de altura fixa para as imagens dentro dos cards do Acervo */
+.img-card-acervo {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+/* =======================================
+   ESTILOS ESPECÍFICOS: PERSONALIDADES (CORRIGIDO E PADRONIZADO)
+   ======================================= */
+
+/* 1. Estilo Básico do Card e Fundo Amarelado */
+.card {
+  /* Aplica o fundo levemente amarelado para a parte branca */
+  background-color: var(--cor-p-fundo) !important;
+  border: 1px solid #ddd;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 10px !important;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  border-color: var(--cor-p-borda);
+}
+
+/* 2. Ajuste Fixo da Imagem */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* 3. PADRONIZAÇÃO DO TÍTULO (UNIFICADO E CORRIGIDO) */
+.card-titulo-personalidade {
+  color: var(--cor-p-titulo);
+  font-size: 1.35rem;
+  font-weight: 700;
+
+  /* Altura DEFINITIVA de 60px para acomodar nomes longos em 2 linhas */
+  height: 60px;
+
+  /* Retirando a margem do <h4> do Bootstrap */
+  margin-bottom: 0;
+
+  /* Permite que o texto quebre em duas linhas dentro da altura fixa */
+  overflow: visible;
+  text-align: center;
+}
+
+/* REGRA ESSENCIAL: Zera a margem do <p> aninhado no <h4> */
+.card-titulo-personalidade p {
+  /* Zera TODAS as margens e padding do parágrafo aninhado no título */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* 4. PADRONIZAÇÃO DA DESCRIÇÃO E TEXTO (<p class="card-text">) */
+.card-text {
+  /* Garante um espaço consistente (40px) para a descrição */
+  min-height: 40px;
+  overflow: hidden;
+
+  /* Ajusta o espaçamento do bloco em relação ao botão abaixo */
+  margin-bottom: 0.5rem;
+
+  /* Centraliza o texto verticalmente dentro do bloco */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+/* Garante que o texto small fique compacto */
+.card-text small {
+  display: block;
+  text-align: center;
+}
+
+/* 5. Estilo do Botão (Ajuste Visual) */
+.btn-outline-dark {
+  border-color: var(--cor-p-borda);
+  color: var(--cor-p-borda);
+  font-weight: bold;
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--cor-p-titulo) !important;
+  border-color: var(--cor-p-titulo) !important;
+  color: white !important;
+}
+
+/* 6. Ajuste o Padding do Corpo do Card (Para remover espaço abaixo do botão) */
+.card-body {
+  /* O padrão é 1.25rem em todos os lados. Reduzindo verticalmente (topo/fundo) */
+  padding: 0.5rem 1.25rem !important;
+}
